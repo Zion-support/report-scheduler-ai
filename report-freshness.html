@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Report freshness before distribution | Zion Tech Group</title>
+<meta name="description" content="A fictional planning example. This guide does not read live reports, schedule jobs or send anything.">
+<link rel="canonical" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness.html">
+<link rel="alternate" hreflang="en" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness.html">
+<link rel="alternate" hreflang="pt-BR" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness-pt-br.html">
+<link rel="alternate" hreflang="es" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness-es.html">
+<link rel="alternate" hreflang="fr" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness-fr.html">
+<link rel="alternate" hreflang="de" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness-de.html">
+<link rel="alternate" hreflang="x-default" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness.html">
+<style>body{margin:0;background:#0b1020;color:#e8ecf8;font:1rem/1.6 system-ui,sans-serif;overflow-wrap:anywhere}header,main,footer{width:min(48rem,calc(100% - 2rem));margin:1.25rem auto}a{color:#a8bfff}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #ffe186;outline-offset:3px}section{padding:1rem;margin-block:1rem;background:#131b30;border:1px solid #58668c;border-radius:.75rem}h1,h2{line-height:1.2}table{width:100%;table-layout:fixed;border-collapse:collapse}caption{text-align:left;font-weight:700;margin-block:.4rem}th,td{padding:.38rem;border:1px solid #647096;text-align:left;vertical-align:top}nav ul{display:flex;flex-wrap:wrap;gap:.45rem 1rem;padding:0;list-style:none}nav a{display:inline-block;padding:.25rem 0}nav a[aria-current]{font-weight:700}footer{border-top:1px solid #58668c;padding-top:1rem}</style>
+</head><body>
+<header><a href="#main">Skip to the guide</a></header>
+<main id="main" tabindex="-1"><h1>Report freshness before distribution</h1><p>A fictional planning example. This guide does not read live reports, schedule jobs or send anything.</p>
+<section aria-labelledby="freshness-example"><h2 id="freshness-example" tabindex="-1">Fictional example: hold an out-of-date report</h2><p>In this example, data must be at most 30 minutes old. Compare the source data’s timestamp against the review time on the same day and in the same time zone. A new file export alone does not make the underlying data newer.</p>
+<table><caption>Two checks of the same report</caption><thead><tr><th scope="col">Check</th><th scope="col">Review time</th><th scope="col">Source time</th><th scope="col">Age (min)</th></tr></thead><tbody>
+<tr><th scope="row">First review</th><td><time datetime="09:00">09:00</time></td><td><time datetime="08:20">08:20</time></td><td>40</td></tr>
+<tr><th scope="row">After refresh</th><td><time datetime="09:10">09:10</time></td><td><time datetime="09:05">09:05</time></td><td>5</td></tr>
+</tbody></table><p>At 09:00 the source is 40 minutes old: hold the report. At 09:10 the refreshed source is 5 minutes old: it meets the example’s freshness rule, but the report has not been approved or sent.</p></section>
+<section aria-labelledby="review"><h2 id="review">Before releasing a report</h2><ul><li>Record the actual data timestamp, the cutoff and the person responsible for the review.</li><li>If the source is too old or the timestamp is missing, hold the report and recheck after refresh.</li><li>Even when the source is fresh, have a person verify the report’s content and intended audience before releasing it.</li></ul></section>
+<h2 id="example-languages">Guide languages</h2><nav aria-labelledby="example-languages"><ul><li><a lang="en" hreflang="en" href="./report-freshness.html#freshness-example" aria-current="page">English</a></li><li><a lang="pt-BR" hreflang="pt-BR" href="./report-freshness-pt-br.html#freshness-example">Português (Brasil)</a></li><li><a lang="es" hreflang="es" href="./report-freshness-es.html#freshness-example">Español</a></li><li><a lang="fr" hreflang="fr" href="./report-freshness-fr.html#freshness-example">Français</a></li><li><a lang="de" hreflang="de" href="./report-freshness-de.html#freshness-example">Deutsch</a></li></ul></nav>
+</main><footer><p><a id="return-app" href="https://ziontechgroup.com/report-scheduler-ai/" hreflang="en">Return to Report Scheduler AI (English)</a></p><p><a id="free-discovery" href="https://ziontechgroup.com/en/discovery/" hreflang="en">Open the free online Discovery</a></p></footer>
+</body></html>

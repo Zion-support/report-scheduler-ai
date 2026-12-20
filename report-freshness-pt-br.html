@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como verificar se os dados do relatório estão atualizados | Zion Tech Group</title>
+<meta name="description" content="Um exemplo fictício de planejamento. Este guia não lê relatórios reais, não agenda tarefas nem faz envios.">
+<link rel="canonical" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness-pt-br.html">
+<link rel="alternate" hreflang="en" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness.html">
+<link rel="alternate" hreflang="pt-BR" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness-pt-br.html">
+<link rel="alternate" hreflang="es" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness-es.html">
+<link rel="alternate" hreflang="fr" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness-fr.html">
+<link rel="alternate" hreflang="de" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness-de.html">
+<link rel="alternate" hreflang="x-default" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness.html">
+<style>body{margin:0;background:#0b1020;color:#e8ecf8;font:1rem/1.6 system-ui,sans-serif;overflow-wrap:anywhere}header,main,footer{width:min(48rem,calc(100% - 2rem));margin:1.25rem auto}a{color:#a8bfff}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #ffe186;outline-offset:3px}section{padding:1rem;margin-block:1rem;background:#131b30;border:1px solid #58668c;border-radius:.75rem}h1,h2{line-height:1.2}table{width:100%;table-layout:fixed;border-collapse:collapse}caption{text-align:left;font-weight:700;margin-block:.4rem}th,td{padding:.38rem;border:1px solid #647096;text-align:left;vertical-align:top}nav ul{display:flex;flex-wrap:wrap;gap:.45rem 1rem;padding:0;list-style:none}nav a{display:inline-block;padding:.25rem 0}nav a[aria-current]{font-weight:700}footer{border-top:1px solid #58668c;padding-top:1rem}</style>
+</head><body>
+<header><a href="#main">Ir para o guia</a></header>
+<main id="main" tabindex="-1"><h1>Como verificar se os dados do relatório estão atualizados</h1><p>Um exemplo fictício de planejamento. Este guia não lê relatórios reais, não agenda tarefas nem faz envios.</p>
+<section aria-labelledby="freshness-example"><h2 id="freshness-example" tabindex="-1">Exemplo fictício: reter um relatório desatualizado</h2><p>Neste exemplo, os dados devem ter no máximo 30 minutos. Compare o horário dos dados de origem com o da revisão no mesmo dia e fuso horário. Exportar um arquivo novo não atualiza, por si só, os dados de origem.</p>
+<table><caption>Duas verificações do mesmo relatório</caption><thead><tr><th scope="col">Verificação</th><th scope="col">Hora da revisão</th><th scope="col">Hora dos dados</th><th scope="col">Idade (min)</th></tr></thead><tbody>
+<tr><th scope="row">Primeira revisão</th><td><time datetime="09:00">09:00</time></td><td><time datetime="08:20">08:20</time></td><td>40</td></tr>
+<tr><th scope="row">Após atualização</th><td><time datetime="09:10">09:10</time></td><td><time datetime="09:05">09:05</time></td><td>5</td></tr>
+</tbody></table><p>Às 09:00, os dados têm 40 minutos: retenha o relatório. Às 09:10, os dados atualizados têm 5 minutos: cumprem o critério do exemplo, mas o relatório ainda não foi aprovado nem enviado.</p></section>
+<section aria-labelledby="review"><h2 id="review">Antes de liberar um relatório</h2><ul><li>Registre o horário real dos dados, o limite de idade e quem é responsável pela revisão.</li><li>Se os dados estiverem desatualizados ou o horário estiver ausente, retenha o relatório e verifique novamente após atualizar a fonte.</li><li>Mesmo quando os dados estiverem atualizados, peça a uma pessoa que confira o conteúdo e os destinatários antes da liberação.</li></ul></section>
+<h2 id="example-languages">Idiomas do guia</h2><nav aria-labelledby="example-languages"><ul><li><a lang="en" hreflang="en" href="./report-freshness.html#freshness-example">English</a></li><li><a lang="pt-BR" hreflang="pt-BR" href="./report-freshness-pt-br.html#freshness-example" aria-current="page">Português (Brasil)</a></li><li><a lang="es" hreflang="es" href="./report-freshness-es.html#freshness-example">Español</a></li><li><a lang="fr" hreflang="fr" href="./report-freshness-fr.html#freshness-example">Français</a></li><li><a lang="de" hreflang="de" href="./report-freshness-de.html#freshness-example">Deutsch</a></li></ul></nav>
+</main><footer><p><a id="return-app" href="https://ziontechgroup.com/report-scheduler-ai/" hreflang="en">Voltar ao Report Scheduler AI (em inglês)</a></p><p><a id="free-discovery" href="https://ziontechgroup.com/discovery/" hreflang="pt-BR">Acessar o Discovery on-line gratuito</a></p></footer>
+</body></html>
