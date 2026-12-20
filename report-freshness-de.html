@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="de"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenaktualität vor dem Versand eines Berichts prüfen | Zion Tech Group</title>
+<meta name="description" content="Ein fiktives Planungsbeispiel. Dieser Leitfaden liest keine echten Berichte, plant keine Aufgaben und versendet nichts.">
+<link rel="canonical" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness-de.html">
+<link rel="alternate" hreflang="en" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness.html">
+<link rel="alternate" hreflang="pt-BR" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness-pt-br.html">
+<link rel="alternate" hreflang="es" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness-es.html">
+<link rel="alternate" hreflang="fr" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness-fr.html">
+<link rel="alternate" hreflang="de" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness-de.html">
+<link rel="alternate" hreflang="x-default" href="https://ziontechgroup.com/report-scheduler-ai/report-freshness.html">
+<style>body{margin:0;background:#0b1020;color:#e8ecf8;font:1rem/1.6 system-ui,sans-serif;overflow-wrap:anywhere}header,main,footer{width:min(48rem,calc(100% - 2rem));margin:1.25rem auto}a{color:#a8bfff}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #ffe186;outline-offset:3px}section{padding:1rem;margin-block:1rem;background:#131b30;border:1px solid #58668c;border-radius:.75rem}h1,h2{line-height:1.2}table{width:100%;table-layout:fixed;border-collapse:collapse}caption{text-align:left;font-weight:700;margin-block:.4rem}th,td{padding:.38rem;border:1px solid #647096;text-align:left;vertical-align:top}nav ul{display:flex;flex-wrap:wrap;gap:.45rem 1rem;padding:0;list-style:none}nav a{display:inline-block;padding:.25rem 0}nav a[aria-current]{font-weight:700}footer{border-top:1px solid #58668c;padding-top:1rem}</style>
+</head><body>
+<header><a href="#main">Zum Leitfaden</a></header>
+<main id="main" tabindex="-1"><h1>Datenaktualität vor dem Versand eines Berichts prüfen</h1><p>Ein fiktives Planungsbeispiel. Dieser Leitfaden liest keine echten Berichte, plant keine Aufgaben und versendet nichts.</p>
+<section aria-labelledby="freshness-example"><h2 id="freshness-example" tabindex="-1">Fiktives Beispiel: einen veralteten Bericht zurückhalten</h2><p>In diesem Beispiel dürfen die Daten höchstens 30 Minuten alt sein. Vergleichen Sie den Zeitstempel der Quelldaten mit dem Prüfzeitpunkt am selben Tag und in derselben Zeitzone. Ein neuer Dateiexport allein macht die Quelldaten nicht aktueller.</p>
+<table><caption>Zwei Prüfungen desselben Berichts</caption><thead><tr><th scope="col">Prüfung</th><th scope="col">Prüfzeit</th><th scope="col">Datenzeit</th><th scope="col">Alter (Min.)</th></tr></thead><tbody>
+<tr><th scope="row">Erste Prüfung</th><td><time datetime="09:00">09:00</time></td><td><time datetime="08:20">08:20</time></td><td>40</td></tr>
+<tr><th scope="row">Nach Aktualisierung</th><td><time datetime="09:10">09:10</time></td><td><time datetime="09:05">09:05</time></td><td>5</td></tr>
+</tbody></table><p>Um 09:00 Uhr sind die Daten 40 Minuten alt: Halten Sie den Bericht zurück. Um 09:10 Uhr sind die aktualisierten Daten 5 Minuten alt: Sie erfüllen das Beispielkriterium, aber der Bericht ist weder freigegeben noch versendet.</p></section>
+<section aria-labelledby="review"><h2 id="review">Vor der Freigabe eines Berichts</h2><ul><li>Dokumentieren Sie den tatsächlichen Zeitstempel der Daten, das Höchstalter und wer die Prüfung verantwortet.</li><li>Sind die Daten zu alt oder fehlt der Zeitstempel, halten Sie den Bericht zurück und prüfen Sie nach der Aktualisierung erneut.</li><li>Auch bei aktuellen Daten sollte eine Person den Inhalt und den vorgesehenen Empfängerkreis vor der Freigabe prüfen.</li></ul></section>
+<h2 id="example-languages">Sprachen des Leitfadens</h2><nav aria-labelledby="example-languages"><ul><li><a lang="en" hreflang="en" href="./report-freshness.html#freshness-example">English</a></li><li><a lang="pt-BR" hreflang="pt-BR" href="./report-freshness-pt-br.html#freshness-example">Português (Brasil)</a></li><li><a lang="es" hreflang="es" href="./report-freshness-es.html#freshness-example">Español</a></li><li><a lang="fr" hreflang="fr" href="./report-freshness-fr.html#freshness-example">Français</a></li><li><a lang="de" hreflang="de" href="./report-freshness-de.html#freshness-example" aria-current="page">Deutsch</a></li></ul></nav>
+</main><footer><p><a id="return-app" href="https://ziontechgroup.com/report-scheduler-ai/" hreflang="en">Zurück zu Report Scheduler AI (auf Englisch)</a></p><p><a id="free-discovery" href="https://ziontechgroup.com/de/discovery/" hreflang="de">Kostenlose Online-Discovery öffnen</a></p></footer>
+</body></html>

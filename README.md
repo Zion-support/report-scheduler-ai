@@ -4,7 +4,7 @@ AI report scheduling and distribution — right report, right person, right time
 
 - 🌐 Live app: https://ziontechgroup.com/report-scheduler-ai/
 - 💼 Plans & pricing: https://ziontechgroup.com/en/plans/
-- 📞 Discovery call: https://ziontechgroup.com/discovery/
+- 🧭 Free online Discovery (Portuguese): https://ziontechgroup.com/discovery/
 - 🧰 All tools: https://ziontechgroup.com/tools/
 - 🕸️ Network hub: https://ziontechgroup.com/zion-app-network/ · [GitHub](https://github.com/Zion-support/zion-app-network)
 
