@@ -1,35 +1,33 @@
 # Report Scheduler AI — Zion Tech Group
 
-AI report scheduling and distribution — right report, right person, right time — part of the **Zion App Network**.
+A fictional report freshness planning example for human review, part of the **Zion App Network**.
 
 - 🌐 Live app: https://ziontechgroup.com/report-scheduler-ai/
 - 💼 Plans & pricing: https://ziontechgroup.com/en/plans/
-- 🧭 Free online Discovery (Portuguese): https://ziontechgroup.com/discovery/
+- 🧭 Free online Discovery: https://ziontechgroup.com/en/discovery/#dq
 - 🧰 All tools: https://ziontechgroup.com/tools/
 - 🕸️ Network hub: https://ziontechgroup.com/zion-app-network/ · [GitHub](https://github.com/Zion-support/zion-app-network)
 
-## What it does
+## What this guide provides
 
-Report Scheduler AI learns when each stakeholder actually reads reports, then generates and delivers personalized report digests at the moment they're most useful — no more unread Monday PDF dumps.
+Five static localized pages illustrate a 30-minute freshness cutoff for fictional data: at 09:00, a source timestamp of 08:20 is 40 minutes old, so hold the report. At 09:10, the refreshed source timestamp of 09:05 is 5 minutes old, so it meets the example's freshness rule only. A person must still verify the content and audience before release; no approval or sending occurs.
 
-## Key features
+This is planning material only. It does not access live reports, measure engagement, schedule jobs, generate personalized digests, send messages via any channel, or transfer data to other tools. No automated freshness guarantee is provided.
 
-- **Smart timing** — delivery optimized per recipient's engagement patterns.
-- **Personalized digests** — each person gets the KPIs relevant to their role.
-- **Multi-channel delivery** — email, Slack, Teams, or embedded portal.
-- **Data-freshness guard** — reports held if source data is stale (with [Data Quality Watchdog](https://ziontechgroup.com/data-quality-watchdog/)).
-- **Engagement analytics** — know which reports are read, and prune the rest.
+## Guide languages
 
-## Who it's for
-
-Analytics and ops teams tired of building reports nobody opens.
+- English: https://ziontechgroup.com/report-scheduler-ai/report-freshness.html#freshness-example
+- Português (Brasil): https://ziontechgroup.com/report-scheduler-ai/report-freshness-pt-br.html#freshness-example
+- Español: https://ziontechgroup.com/report-scheduler-ai/report-freshness-es.html#freshness-example
+- Français: https://ziontechgroup.com/report-scheduler-ai/report-freshness-fr.html#freshness-example
+- Deutsch: https://ziontechgroup.com/report-scheduler-ai/report-freshness-de.html#freshness-example
 
 ## Zion App Network (related apps)
 
-- [dashboard-insight-narrator](https://github.com/Zion-support/dashboard-insight-narrator) — add written insights to every report: https://ziontechgroup.com/dashboard-insight-narrator/
-- [metric-anomaly-alerter](https://github.com/Zion-support/metric-anomaly-alerter) — attach active anomalies to digests: https://ziontechgroup.com/metric-anomaly-alerter/
-- [etl-pipeline-monitor](https://github.com/Zion-support/etl-pipeline-monitor) — schedule around pipeline completion: https://ziontechgroup.com/etl-pipeline-monitor/
-- [data-catalog-copilot](https://github.com/Zion-support/data-catalog-copilot) — link report metrics to definitions: https://ziontechgroup.com/data-catalog-copilot/
+- [dashboard-insight-narrator](https://github.com/Zion-support/dashboard-insight-narrator) — report narrative review: https://ziontechgroup.com/dashboard-insight-narrator/
+- [metric-anomaly-alerter](https://github.com/Zion-support/metric-anomaly-alerter) — anomaly review: https://ziontechgroup.com/metric-anomaly-alerter/
+- [etl-pipeline-monitor](https://github.com/Zion-support/etl-pipeline-monitor) — pipeline timing review: https://ziontechgroup.com/etl-pipeline-monitor/
+- [data-catalog-copilot](https://github.com/Zion-support/data-catalog-copilot) — metric definition review: https://ziontechgroup.com/data-catalog-copilot/
 - [newsletter-growth-copilot](https://github.com/Zion-support/newsletter-growth-copilot) — https://ziontechgroup.com/newsletter-growth-copilot/
 
 
